@@ -1,0 +1,7 @@
+{
+  "parent": "aquifer:block/template_anvil",
+  "textures": {
+    "body": "nanvil:block/netherite_anvil",
+    "top": "nanvil:block/netherite_anvil"
+  }
+}

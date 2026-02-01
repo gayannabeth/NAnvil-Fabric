@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "nanvil:block/netherite_anvil",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "nanvil:block/netherite_anvil",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "nanvil:block/netherite_anvil"
+    },
+    "facing=west": {
+      "model": "nanvil:block/netherite_anvil",
+      "y": 90
+    }
+  }
+}

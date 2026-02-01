@@ -1,0 +1,8 @@
+{
+  "block.nanvil.netherite_anvil": "Netherite Anvil",
+  "nanvil.config": "Netherite Anvil Options",
+  "nanvil.config.netherite_anvil.extra_damage": "Netherite Anvil Extra Damage",
+  "nanvil.config.netherite_anvil.extra_damage.tooltip": "Extra damage from a falling Netherite Anvil",
+  "nanvil.config.netherite_anvil.no_repair_cost_chance": "No Repair Cost Chance",
+  "nanvil.config.netherite_anvil.no_repair_cost_chance.tooltip": "Chance for the Netherite Anvil to not increase the repair cost value of an item"
+}

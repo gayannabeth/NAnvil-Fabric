@@ -1,0 +1,49 @@
+{
+	"schemaVersion": 1,
+	"id": "nanvil",
+	"version": "${version}",
+	"name": "Netherite Anvil",
+	"description": "Standalone port of the SSWPlus Netherite Anvil",
+	"authors": [
+		"gayannabeth",
+		"Montanoceratops",
+		"Ashley"
+	],
+	"contact": {
+		"email": "mountainspring379@gmail.com",
+		"discord": "https://discord.gg/8KZvZHq"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/nanvil/icon.png",
+	"environment": "*",
+	"accessWidener" : "nanvil.classtweaker",
+	"entrypoints": {
+		"main": [
+			"gay.mountainspring.nanvil.NAnvil"
+		],
+		"client": [
+			"gay.mountainspring.nanvil.client.NAnvilClient"
+		],
+		"fabric-datagen": [
+			"gay.mountainspring.nanvil.datagen.NAnvilDataGen"
+		],
+		"modmenu": [
+			"gay.mountainspring.nanvil.client.modmenu.NAnvilModMenu"
+		]
+	},
+	"mixins": [
+		"nanvil.mixins.json",
+		{
+			"config": "nanvil.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"cloth-config": "*",
+		"aquifer": "*"
+	}
+}

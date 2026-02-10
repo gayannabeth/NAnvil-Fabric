@@ -6,6 +6,7 @@ import org.slf4j.LoggerFactory;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 
+import gay.mountainspring.aquifer.Aquifer;
 import gay.mountainspring.nanvil.block.NAnvilBlocks;
 import gay.mountainspring.nanvil.config.NAnvilConfig;
 import gay.mountainspring.nanvil.item.NAnvilItems;
@@ -28,7 +29,7 @@ public class NAnvil implements ModInitializer {
 		NAnvilBlocks.init();
 		NAnvilItems.init();
 		
-		ItemGroupEvents.modifyEntriesEvent(ItemGroups.FUNCTIONAL).register(entries -> {
+		ItemGroupEvents.modifyEntriesEvent(ItemGroups.FUNCTIONAL).register(Aquifer.NANVIL_ID, entries -> {
 			entries.addAfter(Items.DAMAGED_ANVIL, NAnvilItems.NETHERITE_ANVIL);
 		});
 		
